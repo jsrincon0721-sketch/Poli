@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(48, 105, 155);
+    margin:0;
+    padding:0;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    min-height:100vh;
+
+}
+
+.tarjeta
+
+{
+    background-color: rgb(206, 21, 21);
+    max-width: 400px;
+    padding: 50px;
+    border-radius: 10%;
+    box-shadow: 0 4px 8px rgba(0,0,0,1);
+    text-align: center;
+
+}
+
+img
+{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+ul
+{
+    list-style: inside;
+    text-align: left;
+    display: inline-block;
+}
+
+a
+{
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: rgb(9, 9, 236);
+    color: rgb(9, 11, 13);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover
+{
+    background-color: rgb(60, 60, 221);
+}

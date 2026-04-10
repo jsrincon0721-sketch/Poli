@@ -1,0 +1,60 @@
+body
+{
+font-family: monospace;
+background-color: rgb(103, 176, 210);
+text-align: center;
+margin: 0%;
+}
+
+.Tarjeta
+{
+    text-align: center;
+    display: block;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+     background-color: rgb(60, 100, 108);
+    color: rgb(9, 11, 13);
+    text-decoration: none;
+    border-radius: 5px;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+     
+}
+
+.Hola
+{
+     text-align: center;
+   display: inline-block;
+    margin: 10px;
+    padding: 5px 5px;
+    background-color: rgba(255, 255, 255, 0.893);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+    font-size:23px;
+    border-radius: 5px;
+}
+
+.Adios
+{
+    text-align: center;
+   display: inline-block;
+    margin: 10px;
+    padding: 5px 5px;
+    background-color: rgba(255, 255, 255, 0.893);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+    font-size:23px;
+    border-radius: 5px;
+}
+
+.sexo1
+{
+    font-size:30px
+}
+
+.sexo2
+{
+    font-size: 30px;
+}

@@ -1,0 +1,145 @@
+
+body
+{
+font-family: monospace;
+background-color: rgb(24, 147, 204);
+text-align: center;
+margin: 0%;
+}
+
+.Titulo
+{
+    text-align: left;
+   
+    margin: 0px;
+    padding: 3px 10px;
+    background-color: rgba(255, 255, 255, 0.893);
+    color: rgb(9, 11, 13);
+    text-decoration: none;
+   font-size: 9px;
+   font-weight: bold;
+     display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   text-align: center; 
+    margin: 0px;
+    padding: 3px 10px;
+    font-size: 10px;
+}
+
+.menu
+{
+font-size: 10px;
+}
+
+
+.Porto
+{
+    text-align: left;
+     display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   text-align: center; 
+    margin: 0px;
+    padding: 3px 10px;
+    font-size: 10px;
+}
+.Contacto
+{
+   text-align: right;
+   display: inline-block;
+    margin: 10px;
+    padding: 5px 5px;
+    background-color: rgba(255, 255, 255, 0.893);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+    font-size:10px;
+}
+.portafolio
+{
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   text-align: center; 
+   gap: 30px; 
+   padding: 20px;
+   
+}
+
+.tarjeta-1
+{
+    text-align: left;
+    display: block;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+     background-color: rgb(75, 217, 249);
+    color: rgb(9, 11, 13);
+    text-decoration: none;
+    border-radius: 5px;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+     
+}
+
+img
+{
+    width: 350px;
+    height: 350px;
+}
+#foto-2
+ {
+    width: 500px;
+    height: 700px;
+    top: 89px;
+    left: 520px;
+ }
+
+.Tarjeta-2
+{
+text-align: center;
+display: block;
+display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: rgb(75, 217, 249);
+    color: rgb(9, 11, 13);
+    text-decoration: none;
+    border-radius: 5px;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+}
+
+#foto-3
+{
+    width: 350px;
+    height: 350px;
+    top: 100px;
+    right: 10px;
+}
+
+.Tarjeta-3
+{
+    text-align: left;
+    display: block;
+    gap: 50px;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+     background-color: rgb(75, 217, 249);
+    color: rgb(9, 11, 13);
+    text-decoration: none;
+    border-radius: 5px;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+    
+}
+
+.sepa
+{
+    color: black;
+    text-decoration: none;
+}
+
+.sepa2{
+    color: black;
+    text-decoration: none;
+}

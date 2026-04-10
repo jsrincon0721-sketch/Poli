@@ -1,0 +1,174 @@
+body
+{
+font-family: Georgia, 'Times New Roman', Times, serif;
+background-color:#b6b3c4;
+text-align: center;
+margin: 0%;
+}
+
+.Inicio
+{
+text-align: left;
+   
+    margin: 0px;
+    padding: 3px 10px;
+    background-color:#b6b3c4;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+   font-size: 5px;
+   font-weight: bold;
+     display: flex;
+   align-items: center;
+}
+#trabajo-1{
+     width: 200px;
+    height: 450px;
+    top: 50px;
+    right: 10px;
+}
+#trabajo-2{
+    width: 150px;
+    height: 150px;
+}
+
+.menu
+{
+    text-align: left;
+    margin: 0px;
+    padding: 5px 10px;
+    background-color: rgb(27, 26, 26);
+    color: rgb(249, 249, 67);
+  
+
+}
+
+.carousel{
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+
+.cosas
+{
+     text-decoration: none;
+   font-size: 9px;
+   font-weight: bold;
+     display: flex;
+   align-items: center;
+   font-size: 10px;
+   gap:110px;
+   margin-left: 35px;
+}
+
+.ola
+{
+      display: inline-block;
+    color: rgb(9, 11, 13);
+    text-decoration: none;
+    border-radius: 0px;
+}
+.ola:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola2:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola3:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola4:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola5:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola6:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+.Link-1
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.Link-2
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.Link-3
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.Link-4
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.Link-5
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.tarjeta-1
+{
+    margin-top: 15px;
+}
+
+.tarjeta-2
+{
+    margin-top: 15px;
+}
+
+.tarjeta-3
+{
+    margin-top: 15px;
+}
+ 
+.tarjeta-4
+{
+    margin-top: 15px;
+}
+
+.tarjeta-5
+{
+    margin-top: 15px;
+}
+
+.tarjeta-6
+{
+    margin-top: 15px;
+}
+
+.tarjeta-7
+{
+    margin-top: 15px;
+}
+
+.tarjeta-8
+{
+    margin-top: 15px;
+}
+
+.DESCRIPCION
+{
+    font-size: 10px;
+    margin-top: 30px;
+    text-align: center;
+}

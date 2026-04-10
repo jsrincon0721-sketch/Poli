@@ -1,0 +1,210 @@
+body
+{
+font-family: sans-serif;
+background-color: rgba(11, 11, 11, 0.923);
+text-align: center;
+margin: 0%;
+}
+
+.Inicio
+{
+text-align: left;
+   
+    margin: 0px;
+    padding: 3px 10px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(249, 249, 67);
+    text-decoration: none;
+   font-size: 9px;
+   font-weight: bold;
+     display: flex;
+   align-items: center;
+}
+img
+{
+    width: 130px;
+    height: 130px;
+}
+.menu
+{
+    text-align: left;
+    margin: 0px;
+    padding: 5px 10px;
+    background-color: rgb(27, 26, 26);
+    color: rgb(249, 249, 67);
+  
+
+}
+.cosas
+{
+     text-decoration: none;
+   font-size: 9px;
+   font-weight: bold;
+     display: flex;
+   align-items: center;
+   font-size: 10px;
+   gap:110px;
+   margin-left: 35px;
+}
+
+.ola
+{
+      display: inline-block;
+    color: rgb(9, 11, 13);
+    text-decoration: none;
+    border-radius: 0px;
+}
+.ola:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola2:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola3:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola4:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola5:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+
+.ola6:hover
+{
+    background-color: rgb(56, 56, 58);
+}
+.Link-1
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.Link-2
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.Link-3
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.Link-4
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+
+.Link-5
+{
+     color: rgb(249, 249, 67);
+     text-decoration: none;
+}
+.Cantantes
+{
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   text-align: center; 
+   gap: 30px; 
+   padding: 20px;
+   
+}
+
+.Equipo
+{
+     text-align: left;
+     display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   text-align: center; 
+    margin: 35px;
+    padding: 3px 10px;
+    font-size: 10px;
+     color: rgb(249, 249, 67);
+}
+
+.Krist
+{
+    text-align: left;
+    display: block;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+      background-color: rgb(27, 26, 26);
+     color: rgb(209, 240, 74);
+    text-decoration: none;
+    border-radius: 5px;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+      font-size: 25px;
+     
+}
+
+#Krist
+ {
+    width: 350px;
+    height: 350px;
+    top: 100px;
+    left: 10px;
+ }
+
+.Dave
+{
+text-align: center;
+display: block;
+display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+   background-color: rgb(27, 26, 26);
+     color: rgb(209, 240, 74);
+    text-decoration: none;
+    border-radius: 5px;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+      font-size: 25px;
+}
+
+#Dave
+{
+    width: 350px;
+    height: 350px;
+    top: 100px;
+    right: 10px;
+}
+
+.Kurt
+{
+    text-align: left;
+    display: block;
+    gap: 50px;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: rgb(27, 26, 26);
+    color: rgb(209, 240, 74);
+    text-decoration: none;
+    border-radius: 5px;
+     box-shadow: 0 4px 8px rgba(0,0,0,1);
+    font-size: 25px;
+}
+
+#Kurt
+{
+    width: 350px;
+    height: 350px;
+    top: 100px;
+    right: 10px;
+}
+
+

@@ -1,0 +1,76 @@
+body
+{
+font-family: sans-serif;
+background-color: rgba(237, 167, 167, 0.923);
+text-align: center;
+margin: 0%;
+}
+
+
+.Titulo
+{
+ 
+ margin-top: 15px;   
+ text-align: left;
+ font-size: 15px;
+    
+}
+
+.menu{
+    margin-top: 15px;
+}
+.carousel{
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+img{
+     width: 200px;
+    height: 450px;
+    top: 100px;
+    right: 10px;
+}
+
+.tarjeta-1
+{
+    margin-top: 15px;
+}
+
+.tarjeta-2
+{
+    margin-top: 15px;
+}
+
+.tarjeta-3
+{
+    margin-top: 15px;
+}
+ 
+.tarjeta-4
+{
+    margin-top: 15px;
+}
+
+.tarjeta-5
+{
+    margin-top: 15px;
+}
+
+.tarjeta-6
+{
+    margin-top: 15px;
+}
+
+.tarjeta-7
+{
+    margin-top: 15px;
+}
+
+.tarjeta-8
+{
+    margin-top: 15px;
+}
+
+.Pie{
+    margin-top: 15px;
+}

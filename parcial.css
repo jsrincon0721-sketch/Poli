@@ -1,0 +1,155 @@
+  body
+    {
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .Titulo-2
+    {
+        text-align: center;
+        margin-top: 35px;
+    }
+   #foto{
+    margin-top: 35px;
+   }
+
+   img{
+     box-shadow: 0 3px 8px rgba(0,0,0,1);
+   }
+
+   #texto{
+    margin-top: 125px;
+    text-align: left;
+    font-size: 25px;
+   }
+
+   .parrafo
+   {
+    font-size: 20px;
+    font-weight: normal;
+   }
+
+   #tarjeta-1
+   {
+    text-align: center;
+    margin-top: 50px;
+    margin-left:50px;
+   }
+
+   #ola
+   {
+    border-radius: 50px;
+   }
+
+    #tarjeta-2
+   {
+    text-align: center;
+    margin-top: -325px;
+    margin-left:850px;
+   }
+
+   #ola-2
+   {
+    border-radius: 50px;
+   }
+
+   #tarjeta-3
+   {
+    text-align: center;
+    margin-top: -325px;
+    margin-left:500px;
+   }
+
+   #ola-3
+   {
+    border-radius: 50px;
+   }
+   
+   .texto-1{
+    margin-top: 35px;
+   }
+
+   .texto-2{
+    margin-top: 35px;
+   }
+
+   .texto-3{
+    margin-top: 35px;
+   }
+
+   #tarjeta-4
+   {
+    text-align: center;
+    margin-top: 50px;
+    margin-left:50px;
+    
+   }
+
+   #ola-4
+   {
+    border-radius: 0%;
+     box-shadow: 0 3px 8px rgba(0,0,0,1);
+   }
+
+    #tarjeta-5
+   {
+    text-align: center;
+    margin-top: -435px;
+    margin-left:850px;
+   }
+
+   #ola-5
+   {
+    border-radius: 0px;
+     box-shadow: 0 3px 8px rgba(0,0,0,1);
+   }
+
+   #tarjeta-6
+   {
+    text-align: center;
+    margin-top: -435px;
+    margin-left:500px;
+   }
+
+   #ola-6
+   {
+    border-radius: 0%;
+     box-shadow: 0 3px 8px rgba(0,0,0,1);
+   }
+   
+   .texto-1{
+    margin-top: 35px;
+   }
+
+   .texto-2{
+    margin-top: 35px;
+   }
+
+   .texto-3{
+    margin-top: 35px;
+   }
+
+   a
+{
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: rgb(0, 21, 249);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover
+{
+    background-color: rgb(60, 60, 221);
+}
+
+.titulo-4
+{
+    text-align: center;
+    margin-top: 35px;
+}
+
+.Tarjeta-7
+{
+    text-align: left;
+}
